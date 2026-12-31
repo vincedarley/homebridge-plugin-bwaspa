@@ -33,6 +33,8 @@
   },
   "keywords": [
     "homebridge-plugin",
+    "supports-hap",
+    "supports-matter",
     "balboa",
     "spa",
     "bwa"
